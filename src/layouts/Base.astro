@@ -1,4 +1,5 @@
 ---
+import Analytics from '../components/Analytics.astro';
 import '../styles.css';
 import site from '../data/site.json';
 import subjects from '../data/subjects.json';
@@ -123,6 +124,7 @@ const org = {
             <li><a href="/contact/">Contact</a></li>
             <li><a href="/terms/">Terms</a></li>
             <li><a href="/privacy/">Privacy</a></li>
+            <li><a href="/privacy/#cookies" data-cookie-settings>Cookie settings</a></li>
           </ul>
         </div>
       </div>
@@ -140,5 +142,6 @@ const org = {
       t.setAttribute('aria-expanded', String(open));
     });
   </script>
-</body>
+  <Analytics />
+  </body>
 </html>
