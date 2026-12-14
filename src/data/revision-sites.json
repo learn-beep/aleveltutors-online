@@ -1,0 +1,60 @@
+[
+  {
+    "name": "Politics",
+    "site": "https://www.alevelpoliticstutor.com",
+    "boards": [
+      {
+        "board": "Pearson Edexcel",
+        "codes": "9PL0 / 8PL0",
+        "path": "/"
+      },
+      {
+        "board": "AQA",
+        "codes": "7152",
+        "path": "/aqa/"
+      }
+    ]
+  },
+  {
+    "name": "Religious Studies",
+    "site": "https://www.alevelreligiousstudiestutor.com",
+    "boards": [
+      {
+        "board": "OCR",
+        "codes": "H573 / H173",
+        "path": "/"
+      }
+    ]
+  },
+  {
+    "name": "Classics, Latin and Greek",
+    "site": "https://www.alevelclassicstutor.com",
+    "boards": [
+      {
+        "board": "OCR Classical Civilisation",
+        "codes": "H408 / H008",
+        "path": "/classical-civilisation/"
+      },
+      {
+        "board": "OCR Latin",
+        "codes": "H443 / H043",
+        "path": "/latin/"
+      },
+      {
+        "board": "OCR Classical Greek",
+        "codes": "H444 / H044",
+        "path": "/greek/"
+      }
+    ]
+  },
+  {
+    "extends": "business",
+    "boards": [
+      {
+        "board": "AQA",
+        "codes": "7132",
+        "path": "/aqa/"
+      }
+    ]
+  }
+]

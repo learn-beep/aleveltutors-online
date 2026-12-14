@@ -3,7 +3,13 @@ import Base from '../layouts/Base.astro';
 import LeadBlock from '../components/LeadBlock.astro';
 import subjects from '../data/subjects.json';
 import { joinList, acuityUrl, teamStats } from '../lib';
-const rows = subjects.flatMap((s: any) => s.tutors.map((t: string) => ({ t, s, info: s.tutorInfo?.[t], id: s.acuity?.[t] })));
+const pairs = subjects.flatMap((s: any) => s.tutors.map((t: string) => ({ t, s, info: s.tutorInfo?.[t], id: s.acuity?.[t] })));
+// One card per tutor; a tutor with two subjects (Tania, Liane) gets both on the same card.
+const rows = [...new Set(pairs.map((p) => p.t))].map((t) => {
+  const mine = pairs.filter((p) => p.t === t);
+  const fees = [...new Set(mine.map((p) => p.s.fee).filter(Boolean))];
+  return { t, subs: mine.map((p) => p.s), s: mine[0].s, info: mine[0].info, id: mine.find((p) => p.id)?.id, fee: fees.length === 1 ? fees[0] : undefined };
+});
 const { tutors, examiners, heads } = teamStats();
 ---
 <Base title="Meet Our Tutors: A-level Teachers and Examiners" description={`Meet our ${tutors} online tutors: experienced A-level specialists, ${examiners} current or former exam board examiners and ${heads} heads of department.`}>
@@ -18,15 +24,15 @@ const { tutors, examiners, heads } = teamStats();
     <div class="wrap">
       <h2 class="sr-only">All tutors</h2>
       <div class="grid grid-3">
-        {rows.map(({ t, s, info, id }) => (
+        {rows.map(({ t, s, subs, info, id, fee }) => (
           <article class="card subject-card">
             <h3>{t}{s.slug === 'biology' ? ' Whitburn' : ''}</h3>
-            <div class="tags"><span class="tag">{s.label}</span>{[...new Set(s.boards.map((b) => b.short))].map((t) => <span class="tag">{t}</span>)}</div>
+            <div class="tags">{subs.map((x) => <span class="tag">{x.label}</span>)}{[...new Set(subs.flatMap((x) => x.boards.map((b) => b.short)))].map((t) => <span class="tag">{t}</span>)}</div>
             <p style="color:var(--ink)">{info}</p>
-            {s.fee && <p><strong>{s.fee}</strong></p>}
+            {fee && <p><strong>{fee}</strong></p>}
             <div class="links">
               {id && <a href={acuityUrl(id)}>Book with {t} ↗</a>}
-              <a href={`/${s.page}/`}>{s.name} tutoring</a>
+              {subs.map((x) => <a href={`/${x.page}/`}>{x.name} tutoring</a>)}
             </div>
           </article>
         ))}
