@@ -715,6 +715,95 @@
     }
   },
   {
+    "slug": "business",
+    "name": "Business",
+    "label": "A-level Business",
+    "page": "online-a-level-business-tutor",
+    "site": "https://www.businessaleveltutor.com",
+    "tutors": [
+      "Liane"
+    ],
+    "boards": [
+      {
+        "board": "Pearson Edexcel",
+        "short": "Edexcel",
+        "codes": "9BS0 / 8BS0",
+        "path": "/",
+        "papers": "Three 2-hour papers, 100 marks each. Paper 1: Marketing, people and global businesses. Paper 2: Business activities, decisions and strategy. Paper 3: Investigating business in a competitive environment."
+      }
+    ],
+    "blurb": "Extracts, calculations and 20-mark answers for Edexcel Business, marked against the levels by a former Edexcel examiner.",
+    "fee": "£100 an hour",
+    "tutorInfo": {
+      "Liane": "Over 20 years teaching at A level, a former Head of Department and a former Edexcel examiner for Business and Economics."
+    },
+    "detail": {
+      "introHeading": "A-level Business tutoring from a former Edexcel examiner",
+      "intro": [
+        "A-level Business looks approachable, and most students can explain the theory. The marks are in using it: applying it to the business in the extract, building a chain of reasoning, and finishing with a judgement that the evidence supports. Liane has examined Edexcel A-level Business, so her lessons are built around what the mark schemes reward."
+      ],
+      "profile": {
+        "Liane": [
+          "Liane has taught at A level for over twenty years, as Head of Department in a school rated outstanding by Ofsted and in an outstanding sixth form college. She has been an examiner for Edexcel A-level Business and A-level Economics.",
+          "Each lesson covers a topic in full, then moves to real past-paper questions, which she marks against the Edexcel levels grids and goes over with the student."
+        ]
+      },
+      "focusHeading": "Where marks are won and lost in A-level Business",
+      "focus": [
+        {
+          "h": "Using the extract",
+          "p": "Every Edexcel question is set on a real business, and the application marks are for using it. An answer that would fit any firm misses those marks, however accurate the theory. Students learn to take evidence from the extract and build it into each point."
+        },
+        {
+          "h": "12- and 20-mark answers",
+          "p": "The longer questions are marked by levels. The top level needs developed chains of reasoning, a balanced argument and a supported judgement at the end. Liane sets these each week, marks them against the levels and goes through them in the next lesson."
+        },
+        {
+          "h": "Calculations",
+          "p": "Ratios, break-even, investment appraisal, elasticity and decision trees all come up. Marks are lost through a formula half remembered, working not shown, or an answer given without its units. A reliable routine makes these some of the safest marks on the paper."
+        },
+        {
+          "h": "Paper 3 and the pre-release",
+          "p": "Paper 3 is set on a context released in advance, and it draws on all four themes. Students who have researched the industry and practised linking the themes together write far more convincing answers than those who treat it as one more paper."
+        }
+      ],
+      "includesHeading": "What lessons with Liane include",
+      "includes": [
+        "One-to-one lessons for Year 12 and Year 13 at a regular weekly time",
+        "Extended answers set each week, marked, and discussed in the next lesson",
+        "Examiner-style written feedback against the Edexcel levels",
+        "Each topic covered in full, followed by real past-paper questions",
+        "Mock-paper walk-throughs before the summer exams"
+      ],
+      "faqs": [
+        {
+          "q": "Which A-level Business exam boards do you teach?",
+          "a": "Liane specialises in Pearson Edexcel Business (9BS0 and AS 8BS0), where she has been an examiner. If your child is on AQA or another board, tell us when you get in touch."
+        },
+        {
+          "q": "Does Liane also tutor A-level Economics?",
+          "a": "Yes. Liane teaches both subjects and has examined both for Edexcel. A-level Economics has its own page on this site."
+        },
+        {
+          "q": "When is the best time to start Business tutoring?",
+          "a": "Students start at every point in the course. Because the longer answers improve with practice and feedback, starting earlier gives more of them time to be written, marked and improved before the exams."
+        },
+        {
+          "q": "How much does an A-level Business tutor cost?",
+          "a": "Lessons are £100 an hour, online and one to one, paid after each lesson. There is no registration fee and no package to buy."
+        },
+        {
+          "q": "How do we book a Business lesson?",
+          "a": "Message Tom on WhatsApp or send the enquiry form with the year group and what is causing most trouble. He will arrange a first lesson with Liane."
+        },
+        {
+          "q": "Is there free A-level Business revision material?",
+          "a": "Yes. Our free site, businessaleveltutor.com, has 486 question parts from 45 Edexcel Business papers since 2016, sorted by topic, each with its extract, mark scheme and the examiner’s comment. It also has an AQA section. There is no sign-up."
+        }
+      ]
+    }
+  },
+  {
     "slug": "sociology",
     "name": "Sociology",
     "page": "online-a-level-sociology-tutor",
@@ -1218,6 +1307,121 @@
         {
           "q": "Is there free A-level Environmental Science revision material?",
           "a": "Yes. Our free site, alevelenvironmentalsciencetutor.com, has 551 question parts from 14 AQA Environmental Science papers, sorted by topic, each with its mark scheme and the examiner’s comment. There is no sign-up."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "gcse-maths",
+    "name": "GCSE Maths",
+    "label": "GCSE Maths",
+    "level": "GCSE",
+    "page": "online-gcse-maths-tutor",
+    "titleBoards": "Edexcel, AQA and IGCSE",
+    "site": "https://www.mathsgcsetutor.com",
+    "tutors": [
+      "Tania"
+    ],
+    "boards": [
+      {
+        "board": "Pearson Edexcel GCSE",
+        "short": "Edexcel",
+        "codes": "1MA1",
+        "path": "/",
+        "papers": "Three papers of 1h 30, 80 marks each. Paper 1 is non-calculator; Papers 2 and 3 allow a calculator."
+      },
+      {
+        "board": "AQA GCSE",
+        "short": "AQA",
+        "codes": "8300",
+        "path": "/aqa/",
+        "papers": "Three papers of 1h 30, 80 marks each. Paper 1 is non-calculator; Papers 2 and 3 allow a calculator."
+      },
+      {
+        "board": "Pearson Edexcel International GCSE",
+        "short": "Edexcel IGCSE",
+        "codes": "4MA1",
+        "path": "/igcse-edexcel/",
+        "papers": "Two 2-hour papers, 100 marks each. A calculator is allowed in both."
+      },
+      {
+        "board": "Cambridge IGCSE",
+        "short": "Cambridge IGCSE",
+        "codes": "0580",
+        "path": "/igcse-cambridge/",
+        "papers": "Extended: Paper 2 (non-calculator) and Paper 4 (calculator), 2 hours and 100 marks each."
+      }
+    ],
+    "blurb": "GCSE and IGCSE Maths for Years 9 to 11 and resits, taught calmly and step by step by a teacher of nearly 40 years.",
+    "fee": "£75 for a 45-minute lesson",
+    "acuity": {
+      "Tania": 29639314
+    },
+    "tutorInfo": {
+      "Tania": "Nearly 40 years teaching A-level Maths and Further Maths, and still teaches at a sixth form college."
+    },
+    "detail": {
+      "introHeading": "GCSE Maths tutoring from a teacher of nearly 40 years",
+      "intro": [
+        "GCSE Maths matters for almost every next step, and it is the subject where confidence makes the biggest difference. A student who has decided they “can’t do maths” stops attempting questions they could answer. Tania’s lessons are calm and go at the student’s pace: she finds where the understanding stops, explains the idea underneath, and practises it on real exam questions until it feels secure."
+      ],
+      "profile": {
+        "Tania": [
+          "Tania has nearly 40 years of experience teaching maths and still has great enthusiasm for the subject. She teaches GCSE Maths and A-level Maths at a top sixth form college, so she knows the GCSE course thoroughly and which skills matter most for what comes after it.",
+          "She has a deep understanding of how students learn maths and of the best ways to help when something isn’t making sense. Parents and students most often mention how clearly she explains the reasoning behind each step."
+        ]
+      },
+      "focusHeading": "Where marks are won and lost in GCSE Maths",
+      "focus": [
+        {
+          "h": "Algebra",
+          "p": "Algebra runs through the whole Higher paper: rearranging, quadratics, simultaneous equations, algebraic fractions and proof. A weak spot here costs marks in geometry, ratio and graphs as well, so it is usually the first thing to make secure."
+        },
+        {
+          "h": "Showing the working",
+          "p": "Most questions give method marks, so a wrong answer with clear working can still score. Students who write only an answer lose those marks, and so do students who leave a question blank. Tania teaches a habit of setting every question out."
+        },
+        {
+          "h": "Problem-solving questions",
+          "p": "The longer questions do not say which topic they are testing, and they often combine two or three. Practice at reading the question, picking out what is given and deciding on a first step turns these from the questions students skip into marks they can collect."
+        },
+        {
+          "h": "The non-calculator paper",
+          "p": "On most boards one paper is sat without a calculator. Fractions, percentages, standard form and surds all have to be done by hand, accurately and reasonably quickly. A few minutes of this in each lesson makes a clear difference."
+        }
+      ],
+      "includesHeading": "What lessons with Tania include",
+      "includes": [
+        "One-to-one 45-minute lessons for Years 9, 10 and 11, and for students resitting",
+        "Edexcel, AQA, Edexcel International GCSE or Cambridge IGCSE",
+        "The student chooses what to work on: a topic from school, some homework or a past paper",
+        "Each idea explained step by step, then practised on real exam questions",
+        "Extra resources for weaker topics between lessons"
+      ],
+      "faqs": [
+        {
+          "q": "Which GCSE Maths exam boards do you teach?",
+          "a": "Tania teaches Pearson Edexcel GCSE (1MA1), AQA GCSE (8300), Pearson Edexcel International GCSE (4MA1) and Cambridge IGCSE (0580). If your child is on another board, tell us when you get in touch."
+        },
+        {
+          "q": "Does Tania also tutor A-level Maths?",
+          "a": "Yes. Tania teaches A-level Maths as well, which has its own page on this site, so a student can stay with her after GCSE."
+        },
+        {
+          "q": "When should GCSE Maths tutoring start?",
+          "a": "Students start at any point from Year 9 to Year 11, and when preparing for a resit. Most have one lesson a week. Starting earlier spreads the work out; starting in Year 11 is often prompted by mock results."
+        },
+        {
+          "q": "How much does GCSE Maths tutoring cost?",
+          "a": "Lessons with Tania are £75 for 45 minutes, online and one to one, paid after each lesson. There is no registration fee and no package to buy."
+        },
+        {
+          "q": "How do we book a GCSE Maths lesson?",
+          "a": "Choose a time in Tania’s calendar from this page. If you would rather ask a question first, message Tom on WhatsApp or send the enquiry form."
+        },
+        {
+          "q": "Is there free GCSE Maths revision material?",
+          "a": "Yes. Our free site, mathsgcsetutor.com, has every Higher tier question from 48 Edexcel GCSE papers and 48 AQA GCSE papers since 2017, with sections for Edexcel International GCSE and Cambridge IGCSE, sorted by topic, each with its mark scheme and the examiner’s comment. There is no sign-up."
         }
       ]
     }
