@@ -306,7 +306,14 @@
           "a": "Yes. alevelbiologytutor.com has past-paper questions, revision resources and guides to what should be covered by each point in Year 12 and Year 13."
         }
       ]
-    }
+    },
+    "cardLinks": [
+      {
+        "label": "Group classes for AQA and OCR A, £45",
+        "href": "https://www.alevelbiologytutor.com/weekly-group-tutorials?utm_source=aleveltutors-online&utm_medium=sister_site&utm_campaign=group_classes",
+        "promo": "classes"
+      }
+    ]
   },
   {
     "slug": "chemistry",

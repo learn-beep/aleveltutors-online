@@ -84,6 +84,11 @@ const ordered = [...reviews].sort((a, b) => (b.text.includes('Medicine') ? 1 : 0
       <div class="grid grid-3">
         {subjects.map((s) => <SubjectCard s={s} />)}
       </div>
+      <div class="card subject-card" style="margin-top:20px" data-promo="matchers" data-placement="home">
+        <h3>Applying for medicine or dentistry?</h3>
+        <p>Free tools that compare your grades and UCAT score with what each UK school asks for.</p>
+        <div class="links"><a href="https://www.alevelbiologytutor.com/medicine-applications?utm_source=aleveltutors-online&utm_medium=sister_site&utm_campaign=matchers">Medical school matcher ↗</a> <a href="https://www.alevelbiologytutor.com/dental-school-matcher?utm_source=aleveltutors-online&utm_medium=sister_site&utm_campaign=matchers">Dental school matcher ↗</a></div>
+      </div>
     </div>
   </section>
 
@@ -173,4 +178,12 @@ const ordered = [...reviews].sort((a, b) => (b.text.includes('Medicine') ? 1 : 0
   </section>
 
   <LeadBlock />
+  <script is:inline>
+    document.addEventListener('click', function (e) {
+      var a = e.target.closest('a[data-promo], [data-promo] a');
+      if (!a || typeof window.gtag !== 'function') return;
+      var box = a.closest('[data-promo]');
+      window.gtag('event', 'promo_click', { promo: box.getAttribute('data-promo'), placement: box.getAttribute('data-placement'), link_text: a.textContent.trim(), link_url: a.href });
+    });
+  </script>
 </Base>
