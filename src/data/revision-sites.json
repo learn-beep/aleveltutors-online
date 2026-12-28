@@ -56,5 +56,15 @@
         "path": "/aqa/"
       }
     ]
+  },
+  {
+    "extends": "economics",
+    "boards": [
+      {
+        "board": "AQA",
+        "codes": "7136 / 7135",
+        "path": "/aqa/"
+      }
+    ]
   }
 ]
